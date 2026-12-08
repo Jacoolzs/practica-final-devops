@@ -1,0 +1,11 @@
+{
+  "name": "practica-final-devops",
+  "version": "1.0.0",
+  "description": "Aplicacion web Hola Mundo con pruebas unitarias, Docker y CI/CD con GitHub Actions.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/server.test.js"
+  },
+  "license": "MIT"
+}
